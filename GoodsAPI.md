@@ -96,6 +96,7 @@ CREATE INDEX `goods_reg_dm_idx` ON `company` (`reg_dm`);
 CREATE UNIQUE INDEX `company_index_8` ON `company` (`com_id`);
 ```
 
+- V1dbdiagram
 ``` sql
 
 Table goods as G {
@@ -233,6 +234,7 @@ CREATE UNIQUE INDEX `company_index_13` ON `company` (`com_id`);
 
 ```
 
+- V2dbdiagram
 ``` sql
 
 Table category as cy {
@@ -321,3 +323,5 @@ Ref: "category"."parent_category_no" < "category"."category_no"
 - 프로젝트에 임의로 개발 편의성을 위해 InitDb 라는것을 Application 실행 할 때
 - 테스트 데이터 넣도록 처리 해두었습니다.
 - 사용을 안하시면 @Componet 어노테이션을 주석 처리 해주시면 됩니다.
+- dbdiagram 스크립트는 https://dbdiagram.io/ 다이어그램 사이트에 스크립트 넣어주시면 다이어 그램이 보입니다.
+
